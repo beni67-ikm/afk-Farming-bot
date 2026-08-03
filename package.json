@@ -1,0 +1,27 @@
+{
+  "name": "afk-farming-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beni67-ikm/afk-Farming-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/beni67-ikm/afk-Farming-bot/issues"
+  },
+  "homepage": "https://github.com/beni67-ikm/afk-Farming-bot#readme",
+  "dependencies": {
+    "mineflayer": "^4.37.1",
+    "mineflayer-pathfinder": "^2.4.5",
+    "prismarine-windows": "^2.10.0",
+    "vec3": "^0.2.0"
+  }
+}
